@@ -1,5 +1,6 @@
 /node_modules
 /public/build
+/public/filament/components
 /public/css/filament
 /public/fonts/filament
 /public/hot

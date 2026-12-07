@@ -6,6 +6,8 @@ use App\Filament\Pages\Auth\Login;
 use App\Http\Middleware\Authenticate;
 use Filament\Http\Middleware\DisableBladeIconComponents;
 use Filament\Http\Middleware\DispatchServingFilamentEvent;
+use Filament\Inertia\Assets\ReactComponent;
+use Filament\Inertia\Assets\VueComponent;
 use Filament\Panel;
 use Filament\PanelProvider;
 use Filament\Support\Colors\Color;
@@ -41,6 +43,13 @@ class AdminPanelProvider extends PanelProvider
                 'Blog',
             ])
             ->databaseNotifications()
+            // The demo's own front-end components, built by `npm run build:components` into
+            // `public/filament/components/{react,vue}` and registered under the `$view` of their PHP classes. Only the
+            // one matching the panel's front end (`->react()` or `->vue()`) is loaded.
+            ->assets([
+                ReactComponent::make('filament.widgets.features-overview', public_path('filament/components/react/features-overview.js')),
+                VueComponent::make('filament.widgets.features-overview', public_path('filament/components/vue/features-overview.js')),
+            ])
             ->globalSearchKeyBindings(['command+k', 'ctrl+k'])
             ->globalSearchFieldKeyBindingSuffix()
             ->middleware([

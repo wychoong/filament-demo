@@ -24,8 +24,14 @@ use App\Models\HR\Project;
 use App\Models\Shop\Order;
 use App\Models\Shop\Product;
 use Filament\Inertia\Widgets\Widget;
+use Filament\Support\Frontend\Frontend;
 use Illuminate\Database\Eloquent\Model;
+use Illuminate\Support\Str;
 
+/**
+ * Rendered by the demo's own front-end components (`resources/js/filament/features-overview.{tsx,vue}`), registered
+ * under `$view` in `AdminPanelProvider`. Everything they show comes from `getViewData()`.
+ */
 class FeaturesOverview extends Widget
 {
     protected string $view = 'filament.widgets.features-overview';
@@ -33,6 +39,85 @@ class FeaturesOverview extends Widget
     protected int | string | array $columnSpan = 'full';
 
     protected static bool $isLazy = false;
+
+    /**
+     * Tailwind classes per category colour. They are written out in full here, in `app/Filament`, which the theme
+     * scans (`@source`), so they are compiled into the theme CSS.
+     *
+     * @var array<string, array{gradient: string, bg: string, text: string, ring: string, dot: string}>
+     */
+    protected array $colors = [
+        'blue' => [
+            'gradient' => 'from-blue-500 to-indigo-500',
+            'bg' => 'bg-blue-50 dark:bg-blue-500/10',
+            'text' => 'text-blue-600 dark:text-blue-400',
+            'ring' => 'ring-blue-200/80 dark:ring-blue-500/20',
+            'dot' => 'bg-blue-500',
+        ],
+        'violet' => [
+            'gradient' => 'from-violet-500 to-purple-500',
+            'bg' => 'bg-violet-50 dark:bg-violet-500/10',
+            'text' => 'text-violet-600 dark:text-violet-400',
+            'ring' => 'ring-violet-200/80 dark:ring-violet-500/20',
+            'dot' => 'bg-violet-500',
+        ],
+        'amber' => [
+            'gradient' => 'from-amber-500 to-orange-500',
+            'bg' => 'bg-amber-50 dark:bg-amber-500/10',
+            'text' => 'text-amber-600 dark:text-amber-400',
+            'ring' => 'ring-amber-200/80 dark:ring-amber-500/20',
+            'dot' => 'bg-amber-500',
+        ],
+        'rose' => [
+            'gradient' => 'from-rose-500 to-pink-500',
+            'bg' => 'bg-rose-50 dark:bg-rose-500/10',
+            'text' => 'text-rose-600 dark:text-rose-400',
+            'ring' => 'ring-rose-200/80 dark:ring-rose-500/20',
+            'dot' => 'bg-rose-500',
+        ],
+        'emerald' => [
+            'gradient' => 'from-emerald-500 to-teal-500',
+            'bg' => 'bg-emerald-50 dark:bg-emerald-500/10',
+            'text' => 'text-emerald-600 dark:text-emerald-400',
+            'ring' => 'ring-emerald-200/80 dark:ring-emerald-500/20',
+            'dot' => 'bg-emerald-500',
+        ],
+        'cyan' => [
+            'gradient' => 'from-cyan-500 to-sky-500',
+            'bg' => 'bg-cyan-50 dark:bg-cyan-500/10',
+            'text' => 'text-cyan-600 dark:text-cyan-400',
+            'ring' => 'ring-cyan-200/80 dark:ring-cyan-500/20',
+            'dot' => 'bg-cyan-500',
+        ],
+        'gray' => [
+            'gradient' => 'from-gray-500 to-slate-600',
+            'bg' => 'bg-gray-100 dark:bg-gray-500/10',
+            'text' => 'text-gray-600 dark:text-gray-400',
+            'ring' => 'ring-gray-200/80 dark:ring-gray-500/20',
+            'dot' => 'bg-gray-500',
+        ],
+    ];
+
+    /**
+     * @return array<string, mixed>
+     */
+    protected function getViewData(): array
+    {
+        $categories = array_values(array_map(fn (array $category): array => [
+            'name' => $category['name'],
+            'icon' => Frontend::icon($category['icon'], $category['iconAlias']),
+            'classes' => $this->colors[$category['color']],
+            'featuresLabel' => count($category['features']) . ' ' . Str::plural('feature', count($category['features'])),
+            'features' => $category['features'],
+        ], $this->getCategories()));
+
+        return [
+            'categories' => $categories,
+            'featuresCount' => array_sum(array_map(fn (array $category): int => count($category['features']), $categories)),
+            'headingIcon' => Frontend::icon('heroicon-o-sparkles', DemoIconAlias::WIDGETS_FEATURES_HEADING),
+            'linkIcon' => Frontend::icon('heroicon-m-chevron-right', DemoIconAlias::WIDGETS_FEATURES_LINK),
+        ];
+    }
 
     /**
      * @return array<int, array{name: string, icon: string, iconAlias: string, color: string, features: array<int, array{name: string, description: string, url: string, resource: string}>}>
