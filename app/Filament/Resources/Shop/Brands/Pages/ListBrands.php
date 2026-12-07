@@ -6,7 +6,7 @@ use App\Filament\Exports\Shop\BrandExporter;
 use App\Filament\Resources\Shop\Brands\BrandResource;
 use Filament\Actions\CreateAction;
 use Filament\Actions\ExportAction;
-use Filament\Resources\Pages\ListRecords;
+use Filament\Inertia\Resources\Pages\ListRecords;
 
 class ListBrands extends ListRecords
 {

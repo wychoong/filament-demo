@@ -6,7 +6,7 @@ use App\Filament\Imports\Blog\CategoryImporter;
 use App\Filament\Resources\Blog\Categories\CategoryResource;
 use Filament\Actions\CreateAction;
 use Filament\Actions\ImportAction;
-use Filament\Resources\Pages\ManageRecords;
+use Filament\Inertia\Resources\Pages\ManageRecords;
 
 class ManageCategories extends ManageRecords
 {

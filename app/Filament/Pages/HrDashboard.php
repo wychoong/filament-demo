@@ -9,7 +9,7 @@ use App\Filament\Widgets\ProjectHealthChart;
 use App\Filament\Widgets\UtilizationRateChart;
 use App\Filament\Widgets\WorkforceInsightsStats;
 use BackedEnum;
-use Filament\Pages\Dashboard as BaseDashboard;
+use Filament\Inertia\Pages\Dashboard as BaseDashboard;
 use Filament\Support\Facades\FilamentIcon;
 use Filament\Support\Icons\Heroicon;
 use Illuminate\Contracts\Support\Htmlable;

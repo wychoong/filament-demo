@@ -3,7 +3,7 @@
 namespace App\Filament\Resources\HR\Tasks\Pages;
 
 use App\Filament\Resources\HR\Tasks\TaskResource;
-use Filament\Resources\Pages\CreateRecord;
+use Filament\Inertia\Resources\Pages\CreateRecord;
 
 class CreateTask extends CreateRecord
 {

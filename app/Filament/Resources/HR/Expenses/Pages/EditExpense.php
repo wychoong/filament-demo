@@ -5,7 +5,7 @@ namespace App\Filament\Resources\HR\Expenses\Pages;
 use App\Filament\Resources\HR\Expenses\ExpenseResource;
 use Filament\Actions\DeleteAction;
 use Filament\Actions\ViewAction;
-use Filament\Resources\Pages\EditRecord;
+use Filament\Inertia\Resources\Pages\EditRecord;
 
 class EditExpense extends EditRecord
 {

@@ -7,7 +7,7 @@ use App\Filament\Resources\Shop\Orders\OrderResource;
 use App\Models\Shop\Order;
 use Filament\Actions\CreateAction;
 use Filament\Pages\Concerns\ExposesTableToWidgets;
-use Filament\Resources\Pages\ListRecords;
+use Filament\Inertia\Resources\Pages\ListRecords;
 use Filament\Schemas\Components\Tabs\Tab;
 
 class ListOrders extends ListRecords

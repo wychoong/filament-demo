@@ -6,7 +6,7 @@ use App\Filament\Exports\Blog\AuthorExporter;
 use App\Filament\Resources\Blog\Authors\AuthorResource;
 use Filament\Actions\CreateAction;
 use Filament\Actions\ExportAction;
-use Filament\Resources\Pages\ManageRecords;
+use Filament\Inertia\Resources\Pages\ManageRecords;
 
 class ManageAuthors extends ManageRecords
 {

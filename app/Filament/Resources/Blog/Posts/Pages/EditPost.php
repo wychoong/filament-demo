@@ -6,7 +6,7 @@ use App\Filament\Resources\Blog\Posts\PostResource;
 use App\Models\Blog\Post;
 use Filament\Actions\DeleteAction;
 use Filament\Actions\ViewAction;
-use Filament\Resources\Pages\EditRecord;
+use Filament\Inertia\Resources\Pages\EditRecord;
 use Illuminate\Contracts\Support\Htmlable;
 
 class EditPost extends EditRecord

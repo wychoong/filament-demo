@@ -2,7 +2,7 @@
 
 namespace App\Filament\Pages\Auth;
 
-class Login extends \Filament\Auth\Pages\Login
+class Login extends \Filament\Inertia\Auth\Pages\Login
 {
     public function mount(): void
     {

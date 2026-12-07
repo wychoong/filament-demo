@@ -3,7 +3,7 @@
 namespace App\Filament\Resources\HR\Timesheets\Pages;
 
 use App\Filament\Resources\HR\Timesheets\TimesheetResource;
-use Filament\Resources\Pages\CreateRecord;
+use Filament\Inertia\Resources\Pages\CreateRecord;
 
 class CreateTimesheet extends CreateRecord
 {

@@ -4,7 +4,7 @@ namespace App\Filament\Resources\Shop\Orders\Widgets;
 
 use App\Filament\Resources\Shop\Orders\Pages\ListOrders;
 use Filament\Widgets\Concerns\InteractsWithPageTable;
-use Filament\Widgets\StatsOverviewWidget as BaseWidget;
+use Filament\Inertia\Widgets\StatsOverviewWidget as BaseWidget;
 use Filament\Widgets\StatsOverviewWidget\Stat;
 use Flowframe\Trend\Trend;
 use Flowframe\Trend\TrendValue;

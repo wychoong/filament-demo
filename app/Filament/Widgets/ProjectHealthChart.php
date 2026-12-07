@@ -4,7 +4,7 @@ namespace App\Filament\Widgets;
 
 use App\Enums\ProjectStatus;
 use App\Models\HR\Project;
-use Filament\Widgets\ChartWidget;
+use Filament\Inertia\Widgets\ChartWidget;
 use Illuminate\Support\Carbon;
 
 class ProjectHealthChart extends ChartWidget

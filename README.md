@@ -1,3 +1,7 @@
+> **Inertia fork of the demo.** This branch is [filamentphp/demo](https://github.com/filamentphp/demo) `5.x` with both panels served by the Inertia React driver (`->react()`, `filament/inertia`) and no Livewire installed. Pages, relation managers and widgets extend the `Filament\Inertia\…` base classes (`Filament\Inertia\Resources\Pages\EditRecord`, `Filament\Inertia\Widgets\ChartWidget`, …). The upstream `/form` route (a local-only Livewire Builder harness) is removed. Filament packages come from a local checkout of the Inertia port (`/Users/wychoong/Project/filament/packages/*`) through a Composer path repository, so change that path to yours. Components the React front end does not support yet render a "not available in the React front end" placeholder.
+>
+> Setup: `composer install && composer setup && php artisan filament:assets && npm ci && npm run build`, then open the site (login is prefilled).
+
 # Filament Demo
 
 A full-featured demo app built with Filament. It covers a realistic spread of admin panel patterns across three modules, an e-commerce shop, a blog, and an HR suite, so you can see how Filament handles real-world use cases.

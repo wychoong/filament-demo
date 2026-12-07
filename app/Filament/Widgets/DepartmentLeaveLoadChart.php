@@ -4,7 +4,7 @@ namespace App\Filament\Widgets;
 
 use App\Enums\LeaveStatus;
 use App\Models\HR\LeaveRequest;
-use Filament\Widgets\ChartWidget;
+use Filament\Inertia\Widgets\ChartWidget;
 
 class DepartmentLeaveLoadChart extends ChartWidget
 {

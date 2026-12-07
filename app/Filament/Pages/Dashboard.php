@@ -3,9 +3,9 @@
 namespace App\Filament\Pages;
 
 use App\Filament\Widgets\FeaturesOverview;
-use Filament\Pages\Dashboard as BaseDashboard;
-use Filament\Widgets\AccountWidget;
-use Filament\Widgets\FilamentInfoWidget;
+use Filament\Inertia\Pages\Dashboard as BaseDashboard;
+use Filament\Inertia\Widgets\AccountWidget;
+use Filament\Inertia\Widgets\FilamentInfoWidget;
 
 class Dashboard extends BaseDashboard
 {

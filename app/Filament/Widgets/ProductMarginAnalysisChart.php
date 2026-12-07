@@ -3,7 +3,7 @@
 namespace App\Filament\Widgets;
 
 use App\Models\Shop\Product;
-use Filament\Widgets\ChartWidget;
+use Filament\Inertia\Widgets\ChartWidget;
 use Filament\Widgets\Concerns\InteractsWithPageFilters;
 
 class ProductMarginAnalysisChart extends ChartWidget

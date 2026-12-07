@@ -5,7 +5,7 @@ namespace App\Filament\Resources\HR\LeaveRequests\Pages;
 use App\Filament\Resources\HR\LeaveRequests\LeaveRequestResource;
 use Filament\Actions\DeleteAction;
 use Filament\Actions\ViewAction;
-use Filament\Resources\Pages\EditRecord;
+use Filament\Inertia\Resources\Pages\EditRecord;
 use Illuminate\Support\Carbon;
 
 class EditLeaveRequest extends EditRecord

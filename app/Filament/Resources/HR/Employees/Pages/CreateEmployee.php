@@ -3,7 +3,7 @@
 namespace App\Filament\Resources\HR\Employees\Pages;
 
 use App\Filament\Resources\HR\Employees\EmployeeResource;
-use Filament\Resources\Pages\CreateRecord;
+use Filament\Inertia\Resources\Pages\CreateRecord;
 
 class CreateEmployee extends CreateRecord
 {

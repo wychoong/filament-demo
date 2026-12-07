@@ -11,7 +11,7 @@ use App\Models\HR\LeaveRequest;
 use Filament\Actions\Action;
 use Filament\Actions\CreateAction;
 use Filament\Pages\Concerns\ExposesTableToWidgets;
-use Filament\Resources\Pages\ListRecords;
+use Filament\Inertia\Resources\Pages\ListRecords;
 use Filament\Schemas\Components\Tabs\Tab;
 use Filament\Support\Facades\FilamentIcon;
 use Filament\Support\Icons\Heroicon;

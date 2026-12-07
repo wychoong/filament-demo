@@ -8,7 +8,7 @@ use App\Models\HR\Department;
 use App\Models\HR\Employee;
 use Filament\Support\Facades\FilamentIcon;
 use Filament\Support\Icons\Heroicon;
-use Filament\Widgets\StatsOverviewWidget as BaseWidget;
+use Filament\Inertia\Widgets\StatsOverviewWidget as BaseWidget;
 use Filament\Widgets\StatsOverviewWidget\Stat;
 
 class WorkforceInsightsStats extends BaseWidget

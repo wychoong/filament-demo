@@ -6,7 +6,7 @@ use App\Enums\LeaveStatus;
 use App\Filament\Resources\HR\LeaveRequests\LeaveRequestResource;
 use App\Models\HR\LeaveRequest;
 use Filament\Actions\CreateAction;
-use Filament\Resources\Pages\ListRecords;
+use Filament\Inertia\Resources\Pages\ListRecords;
 use Filament\Schemas\Components\Tabs\Tab;
 
 class ListLeaveRequests extends ListRecords

@@ -2,7 +2,7 @@
 
 namespace App\Filament\Resources\HR\Departments\RelationManagers;
 
-use Filament\Resources\RelationManagers\RelationManager;
+use Filament\Inertia\Resources\RelationManagers\RelationManager;
 use Filament\Support\Enums\FontWeight;
 use Filament\Tables\Columns\IconColumn;
 use Filament\Tables\Columns\TextColumn;

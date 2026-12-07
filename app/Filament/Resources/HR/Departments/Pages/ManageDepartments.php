@@ -4,7 +4,7 @@ namespace App\Filament\Resources\HR\Departments\Pages;
 
 use App\Filament\Resources\HR\Departments\DepartmentResource;
 use Filament\Actions\CreateAction;
-use Filament\Resources\Pages\ManageRecords;
+use Filament\Inertia\Resources\Pages\ManageRecords;
 
 class ManageDepartments extends ManageRecords
 {

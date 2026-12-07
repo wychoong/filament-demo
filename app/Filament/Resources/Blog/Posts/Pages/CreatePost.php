@@ -3,7 +3,7 @@
 namespace App\Filament\Resources\Blog\Posts\Pages;
 
 use App\Filament\Resources\Blog\Posts\PostResource;
-use Filament\Resources\Pages\CreateRecord;
+use Filament\Inertia\Resources\Pages\CreateRecord;
 
 class CreatePost extends CreateRecord
 {

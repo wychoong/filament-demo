@@ -5,7 +5,7 @@ namespace App\Filament\Resources\HR\Timesheets\Pages;
 use App\Filament\Resources\HR\Timesheets\TimesheetResource;
 use Filament\Actions\CreateAction;
 use Filament\Pages\Concerns\ExposesTableToWidgets;
-use Filament\Resources\Pages\ListRecords;
+use Filament\Inertia\Resources\Pages\ListRecords;
 
 class ListTimesheets extends ListRecords
 {

@@ -5,7 +5,7 @@ namespace App\Filament\Widgets;
 use App\Enums\EmploymentType;
 use App\Models\HR\Employee;
 use App\Models\HR\Timesheet;
-use Filament\Widgets\ChartWidget;
+use Filament\Inertia\Widgets\ChartWidget;
 use Illuminate\Support\Carbon;
 
 class UtilizationRateChart extends ChartWidget

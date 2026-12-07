@@ -3,7 +3,7 @@
 namespace App\Filament\Resources\HR\LeaveRequests\Pages;
 
 use App\Filament\Resources\HR\LeaveRequests\LeaveRequestResource;
-use Filament\Resources\Pages\CreateRecord;
+use Filament\Inertia\Resources\Pages\CreateRecord;
 use Illuminate\Support\Carbon;
 
 class CreateLeaveRequest extends CreateRecord

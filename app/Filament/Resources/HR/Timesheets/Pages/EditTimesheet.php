@@ -4,7 +4,7 @@ namespace App\Filament\Resources\HR\Timesheets\Pages;
 
 use App\Filament\Resources\HR\Timesheets\TimesheetResource;
 use Filament\Actions\DeleteAction;
-use Filament\Resources\Pages\EditRecord;
+use Filament\Inertia\Resources\Pages\EditRecord;
 
 class EditTimesheet extends EditRecord
 {

@@ -7,7 +7,7 @@ use App\Filament\Resources\HR\Expenses\ExpenseResource;
 use App\Models\HR\Expense;
 use Filament\Actions\CreateAction;
 use Filament\Pages\Concerns\ExposesTableToWidgets;
-use Filament\Resources\Pages\ListRecords;
+use Filament\Inertia\Resources\Pages\ListRecords;
 use Filament\Schemas\Components\Tabs\Tab;
 
 class ListExpenses extends ListRecords

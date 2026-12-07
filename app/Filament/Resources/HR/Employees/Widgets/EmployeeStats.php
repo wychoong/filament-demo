@@ -4,7 +4,7 @@ namespace App\Filament\Resources\HR\Employees\Widgets;
 
 use App\Filament\Resources\HR\Employees\Pages\ListEmployees;
 use Filament\Widgets\Concerns\InteractsWithPageTable;
-use Filament\Widgets\StatsOverviewWidget as BaseWidget;
+use Filament\Inertia\Widgets\StatsOverviewWidget as BaseWidget;
 use Filament\Widgets\StatsOverviewWidget\Stat;
 use Illuminate\Support\Carbon;
 

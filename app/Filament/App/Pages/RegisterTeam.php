@@ -3,7 +3,7 @@
 namespace App\Filament\App\Pages;
 
 use Filament\Forms\Components\TextInput;
-use Filament\Pages\Tenancy\RegisterTenant;
+use Filament\Inertia\Pages\Tenancy\RegisterTenant;
 use Filament\Schemas\Schema;
 
 class RegisterTeam extends RegisterTenant

@@ -3,7 +3,7 @@
 namespace App\Filament\Resources\Shop\Categories\Pages;
 
 use App\Filament\Resources\Shop\Categories\CategoryResource;
-use Filament\Resources\Pages\CreateRecord;
+use Filament\Inertia\Resources\Pages\CreateRecord;
 
 class CreateCategory extends CreateRecord
 {

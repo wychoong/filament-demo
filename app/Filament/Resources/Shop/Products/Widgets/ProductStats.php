@@ -4,7 +4,7 @@ namespace App\Filament\Resources\Shop\Products\Widgets;
 
 use App\Filament\Resources\Shop\Products\Pages\ListProducts;
 use Filament\Widgets\Concerns\InteractsWithPageTable;
-use Filament\Widgets\StatsOverviewWidget as BaseWidget;
+use Filament\Inertia\Widgets\StatsOverviewWidget as BaseWidget;
 use Filament\Widgets\StatsOverviewWidget\Stat;
 use Illuminate\Support\Number;
 

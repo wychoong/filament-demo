@@ -6,7 +6,7 @@ use App\Filament\Imports\Shop\CategoryImporter;
 use App\Filament\Resources\Shop\Categories\CategoryResource;
 use Filament\Actions\CreateAction;
 use Filament\Actions\ImportAction;
-use Filament\Resources\Pages\ListRecords;
+use Filament\Inertia\Resources\Pages\ListRecords;
 
 class ListCategories extends ListRecords
 {

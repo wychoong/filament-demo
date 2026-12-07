@@ -4,7 +4,7 @@ namespace App\Filament\Resources\Shop\Products\Pages;
 
 use App\Filament\Resources\Shop\Products\ProductResource;
 use Filament\Actions\DeleteAction;
-use Filament\Resources\Pages\EditRecord;
+use Filament\Inertia\Resources\Pages\EditRecord;
 
 class EditProduct extends EditRecord
 {

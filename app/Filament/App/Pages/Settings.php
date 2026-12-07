@@ -4,7 +4,7 @@ namespace App\Filament\App\Pages;
 
 use App\Filament\DemoIconAlias;
 use BackedEnum;
-use Filament\Pages\Page;
+use Filament\Inertia\Pages\Page;
 use Filament\Support\Facades\FilamentIcon;
 use Filament\Support\Icons\Heroicon;
 use Illuminate\Contracts\Support\Htmlable;

@@ -5,7 +5,7 @@ namespace App\Filament\Resources\Shop\Products\Pages;
 use App\Filament\Resources\Shop\Products\ProductResource;
 use Filament\Actions\CreateAction;
 use Filament\Pages\Concerns\ExposesTableToWidgets;
-use Filament\Resources\Pages\ListRecords;
+use Filament\Inertia\Resources\Pages\ListRecords;
 
 class ListProducts extends ListRecords
 {

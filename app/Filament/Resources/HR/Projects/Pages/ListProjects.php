@@ -5,7 +5,7 @@ namespace App\Filament\Resources\HR\Projects\Pages;
 use App\Filament\Resources\HR\Projects\ProjectResource;
 use Filament\Actions\CreateAction;
 use Filament\Pages\Concerns\ExposesTableToWidgets;
-use Filament\Resources\Pages\ListRecords;
+use Filament\Inertia\Resources\Pages\ListRecords;
 
 class ListProjects extends ListRecords
 {

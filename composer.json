@@ -10,10 +10,11 @@
     "require": {
         "php": "^8.4",
         "fakerphp/faker": "^1.9.1",
-        "filament/filament": "^5.12",
-        "filament/spatie-laravel-media-library-plugin": "^5.12",
-        "filament/spatie-laravel-settings-plugin": "^5.12",
-        "filament/spatie-laravel-tags-plugin": "^5.12",
+        "filament/filament": "@dev",
+        "filament/inertia": "@dev",
+        "filament/spatie-laravel-media-library-plugin": "@dev",
+        "filament/spatie-laravel-settings-plugin": "@dev",
+        "filament/spatie-laravel-tags-plugin": "@dev",
         "flowframe/laravel-trend": "^0.5",
         "guzzlehttp/guzzle": "^8.5",
         "laravel/framework": "^13.43",
@@ -98,6 +99,13 @@
             "pestphp/pest-plugin": true
         }
     },
-    "minimum-stability": "stable",
-    "prefer-stable": true
+    "minimum-stability": "dev",
+    "prefer-stable": true,
+    "repositories": [
+        {
+            "name": "filament",
+            "type": "path",
+            "url": "/Users/wychoong/Project/filament/packages/*"
+        }
+    ]
 }

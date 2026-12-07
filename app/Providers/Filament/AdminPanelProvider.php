@@ -24,6 +24,7 @@ class AdminPanelProvider extends PanelProvider
         return $panel
             ->default()
             ->id('admin')
+            ->react()
             ->topbar(false)
             ->viteTheme('resources/css/filament/admin/theme.css')
             ->login(Login::class)
@@ -56,7 +57,6 @@ class AdminPanelProvider extends PanelProvider
             ->authMiddleware([
                 Authenticate::class,
             ])
-            ->spa()
             ->colors([
                 'primary' => Color::Blue,
             ])

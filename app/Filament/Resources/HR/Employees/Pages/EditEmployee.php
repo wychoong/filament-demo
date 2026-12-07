@@ -6,7 +6,7 @@ use App\Filament\Resources\HR\Employees\EmployeeResource;
 use Filament\Actions\DeleteAction;
 use Filament\Actions\ForceDeleteAction;
 use Filament\Actions\RestoreAction;
-use Filament\Resources\Pages\EditRecord;
+use Filament\Inertia\Resources\Pages\EditRecord;
 
 class EditEmployee extends EditRecord
 {

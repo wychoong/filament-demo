@@ -4,7 +4,7 @@ namespace App\Filament\Resources\Blog\Posts\Pages;
 
 use App\Filament\Resources\Blog\Posts\PostResource;
 use Filament\Actions\CreateAction;
-use Filament\Resources\Pages\ListRecords;
+use Filament\Inertia\Resources\Pages\ListRecords;
 
 class ListPosts extends ListRecords
 {

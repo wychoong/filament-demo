@@ -23,7 +23,7 @@ use App\Models\HR\Expense;
 use App\Models\HR\Project;
 use App\Models\Shop\Order;
 use App\Models\Shop\Product;
-use Filament\Widgets\Widget;
+use Filament\Inertia\Widgets\Widget;
 use Illuminate\Database\Eloquent\Model;
 
 class FeaturesOverview extends Widget
